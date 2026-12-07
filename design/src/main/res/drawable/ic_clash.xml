@@ -1,4 +1,36 @@
-    <!-- 眼镜整体缩小 10% -->
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+
+    <!-- 左右耳朵 -->
+    <path
+        android:fillColor="#079CB4"
+        android:pathData="M10,22 C5,19 5,10 9,5 C12,1 16,4 18,10 L21,17 Z" />
+    <path
+        android:fillColor="#087F98"
+        android:pathData="M11,17 C8,13 9,8 12,6 C14,5 16,10 17,14 Z" />
+
+    <path
+        android:fillColor="#079CB4"
+        android:pathData="M54,22 C59,19 59,10 55,5 C52,1 48,4 46,10 L43,17 Z" />
+    <path
+        android:fillColor="#087F98"
+        android:pathData="M53,17 C56,13 55,8 52,6 C50,5 48,10 47,14 Z" />
+
+    <!-- 河马头部 -->
+    <path
+        android:fillColor="#28BED0"
+        android:pathData="M10,22 C10,11 20,5 32,5 C44,5 54,11 54,22 L55,40 C54,51 46,57 32,57 C18,57 10,51 9,40 Z" />
+
+    <!-- 脸部鼻口 -->
+    <path
+        android:fillColor="#31C7D8"
+        android:pathData="M5,31 C7,24 16,21 32,21 C48,21 57,24 59,31 C63,40 59,51 52,55 C44,60 20,60 12,55 C5,51 1,40 5,31 Z" />
+
+    <!-- 眼镜整体缩小10% -->
     <group
         android:pivotX="32"
         android:pivotY="23"
@@ -35,3 +67,26 @@
             android:pathData="M29,20 C31,18 33,18 35,20 L35,23 C33,22 31,22 29,23 Z" />
 
     </group>
+
+    <!-- 鼻孔 -->
+    <path
+        android:fillColor="#087F91"
+        android:pathData="M17,38 C20,35 24,38 25,42 C26,46 22,49 19,47 C15,45 14,41 17,38 Z" />
+    <path
+        android:fillColor="#087F91"
+        android:pathData="M47,38 C44,35 40,38 39,42 C38,46 42,49 45,47 C49,45 50,41 47,38 Z" />
+
+    <!-- 嘴巴 -->
+    <path
+        android:fillColor="#075C69"
+        android:pathData="M15,55 C23,58 41,58 49,55 L48,61 C40,64 24,64 16,61 Z" />
+
+    <!-- 牙齿 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M17,55 L22,56 L22,61 L18,60 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,56 L47,55 L46,60 L42,61 Z" />
+
+</vector>
