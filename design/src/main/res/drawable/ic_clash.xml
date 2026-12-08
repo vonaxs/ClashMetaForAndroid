@@ -1,99 +1,94 @@
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="64dp"
-    android:height="64dp"
-    android:viewportWidth="64"
-    android:viewportHeight="64">
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="512dp"
+    android:height="512dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
 
-    <!-- 左耳 -->
-    <path
-        android:fillColor="#079CB4"
-        android:pathData="M10,22 C5,19 5,10 9,5 C12,1 16,4 18,10 L21,17 Z"/>
-
-    <path
-        android:fillColor="#087F98"
-        android:pathData="M11,17 C8,13 9,8 12,6 C14,5 16,10 17,14 Z"/>
-
-    <!-- 右耳 -->
-    <path
-        android:fillColor="#079CB4"
-        android:pathData="M54,22 C59,19 59,10 55,5 C52,1 48,4 46,10 L43,17 Z"/>
-
-    <path
-        android:fillColor="#087F98"
-        android:pathData="M53,17 C56,13 55,8 52,6 C50,5 48,10 47,14 Z"/>
-
-    <!-- 河马头部 -->
-    <path
-        android:fillColor="#28BED0"
-        android:pathData="M10,22 C10,11 20,5 32,5 C44,5 54,11 54,22 L55,40 C54,51 46,57 32,57 C18,57 10,51 9,40 Z"/>
-
-    <!-- 脸部鼻口 -->
-    <path
-        android:fillColor="#31C7D8"
-        android:pathData="M5,31 C7,24 16,21 32,21 C48,21 57,24 59,31 C63,40 59,51 52,55 C44,60 20,60 12,55 C5,51 1,40 5,31 Z"/>
-
-    <!-- 眼镜整体缩小10% -->
-    <group
-        android:translateX="3.2"
-        android:translateY="2.3"
-        android:scaleX="0.9"
-        android:scaleY="0.9">
-
-        <!-- 黄色眼镜外框 -->
+    <!-- 1. 左右耳朵 -->
+    <group android:name="ears">
+        <!-- 左耳外轮廓 -->
+        <path android:pathData="M 122 146 C 95 140, 48 135, 38 92 C 30 55, 58 22, 82 26 C 102 30, 102 68, 134 82 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:endX="134"
+                    android:endY="146"
+                    android:startX="35"
+                    android:startY="26"
+                    android:type="linear">
+                    <item android:color="#FF35D4F2" android:offset="0.0" />
+                    <item android:color="#FF189AB8" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- 左耳内轮廓 -->
         <path
-            android:fillColor="#E8B83A"
-            android:pathData="M12.2,14.9 C15.8,11.2 23.9,12.2 28.4,16.7 C31.1,20.3 32,26.6 29.3,29.3 C26.6,32.9 17.6,33.8 12.2,29.3 C8.6,25.7 9.5,18.5 12.2,14.9 Z"/>
+            android:fillColor="#FF13849E"
+            android:pathData="M 108 134 C 86 128, 56 122, 50 92 C 44 65, 62 42, 78 46 C 92 50, 92 78, 118 90 Z" />
 
+        <!-- 右耳外轮廓 -->
+        <path android:pathData="M 390 146 C 417 140, 464 135, 474 92 C 482 55, 454 22, 430 26 C 410 30, 410 68, 378 82 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:endX="477"
+                    android:endY="146"
+                    android:startX="378"
+                    android:startY="26"
+                    android:type="linear">
+                    <item android:color="#FF35D4F2" android:offset="0.0" />
+                    <item android:color="#FF189AB8" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- 右耳内轮廓 -->
         <path
-            android:fillColor="#E8B83A"
-            android:pathData="M35.6,16.7 C40.1,12.2 48.2,11.2 51.8,14.9 C55.4,18.5 56.3,25.7 51.8,29.3 C46.4,33.8 37.4,32.9 34.7,29.3 C32,26.6 32.9,20.3 35.6,16.7 Z"/>
-
-        <!-- 黑色镜片 -->
-        <path
-            android:fillColor="#171322"
-            android:pathData="M14.9,16.7 C18.5,14.9 23.9,14.9 26.6,17.6 C28.4,20.3 29.3,25.7 27.5,28.4 C24.8,30.2 18.5,31.1 14.9,28.4 C12.2,25.7 12.2,19.4 14.9,16.7 Z"/>
-
-        <path
-            android:fillColor="#171322"
-            android:pathData="M37.4,17.6 C40.1,14.9 45.5,14.9 49.1,16.7 C51.8,19.4 51.8,25.7 49.1,28.4 C45.5,31.1 39.2,30.2 36.5,28.4 C34.7,25.7 35.6,20.3 37.4,17.6 Z"/>
-
-        <!-- 镜片高光 -->
-        <path
-            android:fillColor="#FFFFFF"
-            android:pathData="M15.8,18.5 C18.5,16.7 22.1,16.7 24.8,17.6 C22.1,17.6 18.5,18.5 16.7,20.3 Z"/>
-
-        <path
-            android:fillColor="#FFFFFF"
-            android:pathData="M38.3,18.5 C41,16.7 44.6,16.7 47.3,17.6 C43.7,17.6 41,18.5 39.2,20.3 Z"/>
-
-        <!-- 眼镜鼻梁 -->
-        <path
-            android:fillColor="#DCA72D"
-            android:pathData="M29.3,19 C31.1,20.8 32.9,20.8 34.7,19 L34.7,21.7 C32.9,23.5 31.1,23.5 29.3,21.7 Z"/>
-
+            android:fillColor="#FF13849E"
+            android:pathData="M 404 134 C 426 128, 456 122, 462 92 C 468 65, 450 42, 434 46 C 420 50, 420 78, 394 90 Z" />
     </group>
 
-    <!-- 鼻孔 -->
-    <path
-        android:fillColor="#087F91"
-        android:pathData="M17,38 C20,35 24,38 25,42 C26,46 22,49 19,47 C15,45 14,41 17,38 Z"/>
+    <!-- 2. 河马头部主体 -->
+    <group android:name="head">
+        <path android:pathData="M 65 250 C 65 105, 145 28, 256 28 C 367 28, 447 105, 447 250 L 447 290 L 65 290 Z">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:endX="256"
+                    android:endY="290"
+                    android:startX="256"
+                    android:startY="28"
+                    android:type="linear">
+                    <item android:color="#FF48E5FF" android:offset="0.0" />
+                    <item android:color="#FF29C5E6" android:offset="0.6" />
+                    <item android:color="#FF199EC0" android:offset="1.0" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <!-- 顶部高光 -->
+        <path
+            android:fillAlpha="0.7"
+            android:fillColor="#FF8CF2FF"
+            android:pathData="M 135 66 C 170 42, 212 33, 256 33 C 300 33, 342 42, 377 66 C 342 50, 300 43, 256 43 C 212 43, 170 50, 135 66 Z" />
+    </group>
 
-    <path
-        android:fillColor="#087F91"
-        android:pathData="M47,38 C44,35 40,38 39,42 C38,46 42,49 45,47 C49,45 50,41 47,38 Z"/>
+    <!-- 3. 下颌与牙齿 -->
+    <group android:name="jaw_and_teeth">
+        <!-- 下颌外轮廓 -->
+        <path
+            android:fillColor="#FF179AB8"
+            android:pathData="M 68 415 C 88 472, 165 496, 256 496 C 347 496, 424 472, 444 415 L 415 395 L 97 395 Z" />
+        <!-- 口腔深色阴影 -->
+        <path
+            android:fillColor="#FF0B5C70"
+            android:pathData="M 78 418 C 110 462, 178 476, 256 476 C 334 476, 402 462, 434 418 L 405 395 L 107 395 Z" />
 
-    <!-- 嘴巴 -->
-    <path
-        android:fillColor="#075C69"
-        android:pathData="M15,55 C23,58 41,58 49,55 L48,61 C40,64 24,64 16,61 Z"/>
+        <!-- 左下牙 -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M 118 446 L 116 468 C 116 476, 124 481, 136 482 C 148 483, 155 478, 156 470 L 158 453 Z" />
+        <path
+            android:fillColor="#FFDCEEF5"
+            android:pathData="M 116 466 C 116 475, 124 481, 136 482 C 148 483, 155 478, 156 470 L 156 466 C 154 472, 146 475, 136 474 C 125 473, 118 470, 116 466 Z" />
 
-    <!-- 牙齿 -->
-    <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M17,55 L22,56 L22,61 L18,60 Z"/>
-
-    <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M42,56 L47,55 L46,60 L42,61 Z"/>
-
-</vector>
+        <!-- 右下牙 -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M 394 446 L 396 468 C 396 476, 388 48
